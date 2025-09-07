@@ -1,0 +1,7 @@
+Git install step:
+
+run : winget install --id Git.Git -e --source winget -- on powershell
+
+or install from "https://git-scm.com/downloads/win" and install
+
+go to github.vom and register and login
